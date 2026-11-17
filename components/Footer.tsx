@@ -19,6 +19,10 @@ export default function Footer() {
             Practice English with AI
           </a>
         </p>
+        <nav className="mt-3 flex flex-wrap justify-center gap-x-5 gap-y-2" aria-label="More projects from the same maker">
+          <a href="https://dragbikeguide.com/" target="_blank" rel="noopener" className="text-gray-300 hover:text-white underline transition-colors">Drag Bike Guide</a>
+          <a href="https://picunblur.com/" target="_blank" rel="noopener" className="text-gray-300 hover:text-white underline transition-colors">PicUnblur</a>
+        </nav>
         <p className="mt-2">
           &copy; {new Date().getFullYear()} TierListMaker. {t('builtWith')} Next.js
         </p>
