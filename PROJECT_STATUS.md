@@ -1,5 +1,7 @@
 # 项目状态
 
+2026-12-13：首页同作者项目区新增 [Dirt Town](https://dirttown.net/) 试玩入口。
+
 2026-12-13：首页页脚加入同作者项目 [Sculta Studio](https://sculta.org/) 链接。
 
 ## 2026-08-09

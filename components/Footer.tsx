@@ -22,6 +22,7 @@ export default function Footer() {
         <nav className="mt-3 flex flex-wrap justify-center gap-x-5 gap-y-2" aria-label="More projects from the same maker">
           <a href="https://dragbikeguide.com/" target="_blank" rel="noopener" className="text-gray-300 hover:text-white underline transition-colors">Drag Bike Guide</a>
           <a href="https://sculta.org/" className="text-gray-300 hover:text-white underline transition-colors">Sculta Studio — browser 3D modeling</a>
+          <a href="https://dirttown.net/" className="text-gray-300 hover:text-white underline transition-colors">Dirt Town — browser excavator game</a>
           <a href="https://picunblur.com/" target="_blank" rel="noopener" className="text-gray-300 hover:text-white underline transition-colors">PicUnblur</a>
         </nav>
         <p className="mt-2">
