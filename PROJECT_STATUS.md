@@ -1,5 +1,7 @@
 # 项目状态
 
+2026-12-13：首页页脚加入同作者项目 [Sculta Studio](https://sculta.org/) 链接。
+
 ## 2026-08-09
 
 - 在全站页脚加入 `Practice English with AI` 链接，指向
